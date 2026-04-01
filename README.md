@@ -6,22 +6,6 @@
   <b>Crisis Aid</b> – Real-time News and Awareness Hub
 </h1>
 
-<p align="center">
-  <a href="https://github.com/iam-salma/crisis-news-tracker/stargazers">
-    <img src="https://img.shields.io/github/stars/iam-salma/crisis-news-tracker?style=social" alt="Stars"/>
-  </a>
-  <a href="https://github.com/iam-salma/crisis-news-tracker/fork">
-    <img src="https://img.shields.io/github/forks/iam-salma/crisis-news-tracker?style=social" alt="Forks"/>
-  </a>
-  <a href="https://github.com/iam-salma/crisis-news-tracker/issues">
-    <img src="https://img.shields.io/github/issues/iam-salma/crisis-news-tracker" alt="Issues"/>
-  </a>
-  <a href="https://github.com/iam-salma/crisis-news-tracker/pulls">
-    <img src="https://img.shields.io/github/issues-pr/iam-salma/crisis-news-tracker" alt="Pull Requests"/>
-  </a>
-  <img src="https://img.shields.io/github/last-commit/iam-salma/crisis-news-tracker" alt="Last Commit"/>
-</p>
-
 CrisisAid is more than just a news site — it's your real-time window into global emergencies, designed to inform, support, and spark action when it matters most.
 
 Built with a powerful full-stack setup, CrisisAid pulls in live crisis updates from around the world using trusted public APIs. These updates are then brought to life on an interactive world map 🌐 with geo-tagged markers, country filters, and verified donation links 💸 — so you're never just a bystander.
@@ -59,7 +43,7 @@ Join us in turning awareness into action ⚡.
 
 1. 📥 **Clone the repository** :
     ```bash
-    git clone https://github.com/iam-salma/crisis-news-tracker.git
+    git clone https://github.com/zohamaria/CrisisAid.git
     cd crisis-news-tracker
     ```
 
